@@ -200,6 +200,11 @@ export default function Home() {
             text="Download Server"
             variant="stone"
           />
+          <DownloadButton
+            path="/CSMC1.zip"
+            text="Download Modpack"
+            variant="grass"
+          />
         </div>
       </div>
     </>
