@@ -186,22 +186,22 @@ export default function Home() {
         {Modlist}
         <div className="flex flex-row gap-6">
           <DownloadButton
-            path="/client.zip"
+            path="https://github.com/Ilethami/CSMC-site-downloads/releases/download/v.0.0.1/client.zip"
             text="Download Client"
             variant="stone"
           />
           <DownloadButton
-            path="/mods.zip"
+            path="https://github.com/Ilethami/CSMC-site-downloads/releases/download/v.0.0.1/mods.zip"
             text="Download Mods"
             variant="grass"
           />
           <DownloadButton
-            path="/server.zip"
+            path="https://github.com/Ilethami/CSMC-site-downloads/releases/download/v.0.0.1/server.zip"
             text="Download Server"
             variant="stone"
           />
           <DownloadButton
-            path="/CSMC1.zip"
+            path="https://github.com/Ilethami/CSMC-site-downloads/releases/download/v.0.0.1/CSMC1.zip"
             text="Download Modpack"
             variant="grass"
           />
