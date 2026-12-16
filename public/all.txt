@@ -5,7 +5,6 @@ Create: Copycats+
 Create Big Cannons
 Create Deco
 Create Slice & Dice
-Create: Design n' Decor
 Create: New Age
 Create Goggles
 Create: Framed
@@ -13,7 +12,6 @@ Create: Enchantment Industry
 Create: Dragons Plus
 Create Stuff 'N Additions
 Create Contraption Terminals
-Create: Dreams & Desires
 Tom's Simple Storage Mod
 Block Pack
 Carry On
@@ -43,7 +41,6 @@ Loot & Explore
 Bard (RPG Series Plus)
 Witcher (RPG Series Plus)
 Marium's Soulslike Weaponry
-Zenith
 Comforts
 Traveler's Backpack
 Construction Wand (Fabric)
@@ -94,8 +91,6 @@ Pufferfish’s Skills
 Curios API
 More RPG Library
 AttributeFix
-FakerLib
-Zenith Attributes
 Forge Config API Port
 Cardinal Components API
 GlitchCore
