@@ -235,6 +235,9 @@ export default function Home() {
           variant="grass"
         />
       </div>
+      <div className="text-sm text-gray-500 mt-4">
+        PS: Remove Luxium if you want to use Iris, and remove Iris if you want to use Luxium, since they cant go together(Luxium is only for lowend laptops and pcs). Also if you want to download mods only pls download from the Mods button and not the Modpack, client is there for minor client optims and some client sided mods, and if you want to host the server just download both from the server and the mods.
+      </div>
     </div>
   );
 }
