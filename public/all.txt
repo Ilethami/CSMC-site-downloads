@@ -1,0 +1,101 @@
+Create Fabric
+Create: Steam 'n' Rails
+Create Crafts & Additions
+Create: Copycats+
+Create Big Cannons
+Create Deco
+Create Slice & Dice
+Create: Design n' Decor
+Create: New Age
+Create Goggles
+Create: Framed
+Create: Enchantment Industry
+Create: Dragons Plus
+Create Stuff 'N Additions
+Create Contraption Terminals
+Create: Dreams & Desires
+Tom's Simple Storage Mod
+Block Pack
+Carry On
+Saint's Dragons
+Farmer's Delight Refabricated
+Chipped
+Waystones
+Ribbits
+Icarus
+Archers (RPG Series)
+Arsenal (RPG Series)
+Wizards (RPG Series)
+Rogues & Warriors (RPG Series)
+Paladins & Priests (RPG Series)
+Skill Tree (RPG Series)
+Jewelry (RPG Series)
+Armory (RPG Series)
+Relics (RPG Series)
+Gazebos (RPG Series)
+More Relics (RPG Series Plus)
+Berserker (RPG Series Plus)
+Additional Jewelry (RPG Series Plus)
+Archers Expansion (RPG Series Plus)
+Elemental Wizards (RPG Series Plus)
+Forcemaster (RPG Series Plus)
+Loot & Explore
+Bard (RPG Series Plus)
+Witcher (RPG Series Plus)
+Marium's Soulslike Weaponry
+Zenith
+Comforts
+Traveler's Backpack
+Construction Wand (Fabric)
+Biomes O' Plenty
+Create Fabric Sodium Fix
+FerriteCore
+Lithium
+ImmediatelyFast
+ModernFix
+Memory Leak Fix
+Clumps
+Open Parties and Claims
+Lootr
+VeinMiner
+AppleSkin
+Simple Voice Chat
+Jade
+Zoomify (Zoom)
+Just Enough Items (JEI)
+Fzzy Config
+Debugify
+YetAnotherConfigLib (YACL)
+Architectury API
+Fabric Language Kotlin
+Ritchie's Projectile Library
+Silk
+Fabric API
+MezzConfig
+Cloth Config API
+GeckoLib
+Athena
+Resourceful Lib
+TerraBlender
+Balm
+YUNG’s API
+Bookshelf
+Resourceful Config
+Common Network
+Spell Engine
+Spell Power Attributes
+playerAnimator
+Trinkets
+Shield API
+Ranged Weapon API
+Structure Pool API
+Armor Model API
+Pufferfish’s Skills
+Curios API
+More RPG Library
+AttributeFix
+FakerLib
+Zenith Attributes
+Forge Config API Port
+Cardinal Components API
+GlitchCore
